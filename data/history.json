@@ -34140,15 +34140,28 @@
   },
   {
     "date": "2026-12-26",
+    "usdt_price": 1350.0,
+    "fx_rate": 1334.75,
+    "premium_pct": 1.14,
+    "volume": 28574651.8231,
+    "value": 38591657210.66,
+    "btc_premium_pct": 1.16,
+    "btc_krw_price": 66575000.0,
+    "foreignUsd": 49306.39,
+    "foreignSource": "Bitstamp",
+    "btc_krw_low": 65763000.0
+  },
+  {
+    "date": "2026-12-27",
     "usdt_price": 1351.0,
     "fx_rate": 1334.75,
     "premium_pct": 1.22,
-    "volume": 9726926.5112,
-    "value": 13130241581.15,
-    "btc_premium_pct": 1.25,
-    "btc_krw_price": 66112000.0,
-    "foreignUsd": 48919.44,
+    "volume": 7779277.7381,
+    "value": 10507950096.87,
+    "btc_premium_pct": 1.29,
+    "btc_krw_price": 66495000.0,
+    "foreignUsd": 49184.16,
     "foreignSource": "Bitstamp",
-    "btc_krw_low": 65800000.0
+    "btc_krw_low": 66321000.0
   }
 ]
